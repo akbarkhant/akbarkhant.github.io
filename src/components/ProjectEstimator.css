@@ -1,0 +1,232 @@
+.estimator-section {
+  border-top: 1px solid #e8edf3;
+}
+
+.estimator-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(290px, 0.78fr);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.estimator-panel:hover {
+  border-color: rgb(29 78 216 / 35%);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.estimator-options {
+  padding: 24px;
+}
+
+.estimator-subheading {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 26px;
+}
+
+.estimator-step {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  flex: none;
+  place-items: center;
+  border: 1px solid #dbeafe;
+  border-radius: 10px;
+  color: var(--blue);
+  background: #eff6ff;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.estimator-subheading h3 {
+  margin: 0;
+  font-size: 18px;
+  letter-spacing: -0.025em;
+}
+
+.estimator-subheading p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.feature-options {
+  display: grid;
+  gap: 10px;
+}
+
+.feature-option {
+  display: flex;
+  min-height: 51px;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 13px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: #334155;
+  background: #fff;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 550;
+  transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+.feature-option:hover,
+.feature-option.selected {
+  border-color: #93c5fd;
+  background: #f8fbff;
+}
+
+.feature-option input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.custom-check {
+  display: grid;
+  width: 19px;
+  height: 19px;
+  flex: none;
+  place-items: center;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  color: transparent;
+  background: #fff;
+  transition: all 150ms ease;
+}
+
+.feature-option.selected .custom-check {
+  border-color: var(--blue);
+  color: #fff;
+  background: var(--blue);
+}
+
+.feature-option input:focus-visible + .custom-check {
+  outline: 3px solid rgb(29 78 216 / 35%);
+  outline-offset: 3px;
+}
+
+.estimate-result {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  color: #f8fafc;
+  background: var(--navy);
+}
+
+.estimate-result-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #cbd5e1;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.1em;
+}
+
+.estimate-icon {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  border: 1px solid rgb(147 197 253 / 28%);
+  border-radius: 9px;
+  color: #93c5fd;
+  background: rgb(29 78 216 / 20%);
+}
+
+.estimate-timeline {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 29px 0 24px;
+  color: #93c5fd;
+}
+
+.estimate-timeline > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.estimate-timeline span {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.estimate-timeline strong {
+  color: #fff;
+  font-size: 26px;
+  letter-spacing: -0.04em;
+  line-height: 1.2;
+}
+
+.recommended-stack {
+  padding-top: 20px;
+  border-top: 1px solid rgb(148 163 184 / 20%);
+}
+
+.result-label {
+  color: #94a3b8;
+  font-size: 9px;
+  font-weight: 750;
+  letter-spacing: 0.1em;
+}
+
+.stack-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 11px;
+}
+
+.stack-tag {
+  padding: 5px 8px;
+  border: 1px solid rgb(148 163 184 / 23%);
+  border-radius: 6px;
+  color: #dbeafe;
+  background: rgb(148 163 184 / 8%);
+  font-size: 10px;
+}
+
+.estimate-disclaimer {
+  margin: 17px 0 21px;
+  color: #94a3b8;
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.estimator-submit {
+  width: 100%;
+}
+
+.estimate-followup {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 11px;
+  color: #94a3b8;
+  font-size: 10px;
+}
+
+@media (max-width: 760px) {
+  .estimator-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .estimate-result {
+    padding: 24px;
+  }
+}

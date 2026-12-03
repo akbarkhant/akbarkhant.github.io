@@ -1,0 +1,36 @@
+:root {
+  --font-heading: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  font-family: var(--font-body);
+  color: #0f172a;
+  background: #f8fafc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --navy: #0b132b;
+  --navy-soft: #111d3b;
+  --navy-elevated: #17254b;
+  --white: #f8fafc;
+  --surface: #ffffff;
+  --surface-tint: #f1f5f9;
+  --line: #e2e8f0;
+  --line-strong: #cbd5e1;
+  --blue: #1d4ed8;
+  --blue-hover: #1e40af;
+  --blue-soft: rgb(29 78 216 / 9%);
+  --green: #059669;
+  --green-soft: rgb(5 150 105 / 12%);
+  --text: #0f172a;
+  --muted: #475569;
+  --muted-light: #94a3b8;
+  --shadow-card: 0 10px 28px rgb(15 23 42 / 5%), 0 1px 3px rgb(15 23 42 / 4%);
+  --shadow-card-hover: 0 20px 44px rgb(15 23 42 / 10%), 0 4px 12px rgb(29 78 216 / 8%);
+  --shadow-pop: 0 24px 70px rgb(2 8 23 / 28%);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --container: 1160px;
+}
