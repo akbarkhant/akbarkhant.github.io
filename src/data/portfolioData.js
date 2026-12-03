@@ -58,6 +58,28 @@ export const projects = [
     tech: ['React', 'Node.js', 'PostgreSQL', 'Socket.io', 'VPS'],
     liveUrl: 'https://wealth-flux.vercel.app',
     repoUrl: 'https://github.com/akbarkhant/WealthFlux.git',
+    screenshots: [
+      {
+        src: '/assets/projects/wealthflux-login.png',
+        title: 'Sign-in',
+        alt: 'WealthFlux sign-in screen',
+      },
+      {
+        src: '/assets/projects/wealthflux-dashboard.png',
+        title: 'Dashboard',
+        alt: 'WealthFlux financial dashboard overview',
+      },
+      {
+        src: '/assets/projects/wealthflux-ai-assistant.png',
+        title: 'AI Assistant',
+        alt: 'WealthFlux AI financial advisor',
+      },
+      {
+        src: '/assets/projects/wealthflux-settings.png',
+        title: 'Settings',
+        alt: 'WealthFlux profile and workspace settings',
+      },
+    ],
     problem:
       'Personal finance tools need to make day-to-day insight feel immediate while keeping account data organized and dependable.',
     architecture:
