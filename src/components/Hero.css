@@ -79,7 +79,7 @@
   box-shadow: 0 0 0 4px rgb(52 211 153 / 13%);
 }
 
-.hero-center .image-placeholder.hero-avatar {
+.hero-center .hero-avatar {
   width: 112px;
   height: 112px;
   flex: none;
@@ -87,21 +87,9 @@
   margin: 2px 0 0;
   border: 2.5px solid rgb(147 197 253 / 50%);
   border-radius: 50%;
-  color: #dbeafe;
-  background:
-    radial-gradient(circle at 50% 35%, rgb(29 78 216 / 40%), transparent 66%),
-    linear-gradient(145deg, #172554, #111827);
+  object-fit: cover;
+  object-position: center;
   box-shadow: 0 0 0 6px rgb(29 78 216 / 14%);
-}
-
-.hero-center .image-placeholder.hero-avatar span {
-  max-width: 84%;
-  padding: 5px 7px;
-  border: 1px solid rgb(148 163 184 / 22%);
-  border-radius: 7px;
-  color: #dbeafe;
-  background: rgb(11 19 43 / 77%);
-  font-size: 9px;
 }
 
 .hero-center h1,
@@ -194,7 +182,7 @@
     gap: 11px;
   }
 
-  .hero-center .image-placeholder.hero-avatar {
+  .hero-center .hero-avatar {
     width: 112px;
     height: 112px;
   }

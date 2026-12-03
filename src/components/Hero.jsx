@@ -44,10 +44,7 @@ export default function Hero() {
     <section className="hero section-dark" id="home">
       <div className="hero-atmosphere" aria-hidden="true" />
       <div className="hero-center">
-        {/* REPLACE WITH CIRCULAR PORTRAIT: /assets/avatar.jpg */}
-        <div className="image-placeholder hero-avatar" role="img" aria-label="Circular portrait placeholder">
-          <span>Portrait<br />112 × 112</span>
-        </div>
+        <img className="hero-avatar" src="/assets/projects/profile_picture.jpg" alt="Akbar Khan" />
         <h1>Hi, I am Akbar Khan</h1>
         <p className="hero-role" aria-label={typedRole || heroRoles[0]}>
           <span aria-hidden="true">{typedRole || '\u00a0'}</span>
