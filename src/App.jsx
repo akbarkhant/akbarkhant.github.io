@@ -2,6 +2,7 @@ import { useState } from 'react';
 import Navbar from './components/Navbar.jsx';
 import Hero from './components/Hero.jsx';
 import About from './components/About.jsx';
+import Education from './components/Education.jsx';
 import Services from './components/Services.jsx';
 import ProjectEstimator from './components/ProjectEstimator.jsx';
 import Projects from './components/Projects.jsx';
@@ -18,6 +19,7 @@ export default function App() {
       <main>
         <Hero />
         <About />
+        <Education />
         <TechStack />
         <Experience />
         <Projects />
