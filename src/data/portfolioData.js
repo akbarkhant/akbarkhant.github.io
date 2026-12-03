@@ -191,6 +191,28 @@ export const projects = [
     tech: ['TypeScript', 'Python', 'FastAPI', 'PostgreSQL'],
     liveUrl: 'https://bee-7.vercel.app',
     repoUrl: 'https://github.com/akbarkhant/BEE.git',
+    screenshots: [
+      {
+        src: '/assets/projects/bee-home.png',
+        title: 'Home',
+        alt: 'BEE backend engineering encyclopedia home page',
+      },
+      {
+        src: '/assets/projects/bee-search-results.png',
+        title: 'Search Results',
+        alt: 'BEE search results showing engineering articles',
+      },
+      {
+        src: '/assets/projects/bee-article-detail.png',
+        title: 'Article Detail',
+        alt: 'BEE engineering article with related topics and complexity panel',
+      },
+      {
+        src: '/assets/projects/bee-graph-explorer.png',
+        title: 'Graph Explorer',
+        alt: 'BEE graph explorer visualizing related engineering topics',
+      },
+    ],
     problem:
       'The product needed a maintainable interface and a fast, clearly defined backend API that can evolve independently.',
     architecture:
