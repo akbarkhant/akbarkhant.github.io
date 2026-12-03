@@ -142,6 +142,33 @@ export const projects = [
     summary:
       'A commercial operations system designed to bring pharmacy inventory and day-to-day workflows into one place.',
     tech: ['C#', '.NET', 'SQL Server', 'Inventory'],
+    screenshots: [
+      {
+        src: '/assets/projects/pharmasuite-home.png',
+        title: 'Home',
+        alt: 'PharmaSuite landing page with pharmacy inventory and dispensing information',
+      },
+      {
+        src: '/assets/projects/pharmasuite-dashboard.png',
+        title: 'Dashboard',
+        alt: 'PharmaSuite pharmacy dashboard with inventory and expiry summaries',
+      },
+      {
+        src: '/assets/projects/pharmasuite-counter-pos.png',
+        title: 'Counter POS',
+        alt: 'PharmaSuite counter point-of-sale and prescription checkout',
+      },
+      {
+        src: '/assets/projects/pharmasuite-reports.png',
+        title: 'Reports & Exports',
+        alt: 'PharmaSuite reports and sales export dashboard',
+      },
+      {
+        src: '/assets/projects/pharmasuite-staff.png',
+        title: 'Staff & Roles',
+        alt: 'PharmaSuite staff and role management screen',
+      },
+    ],
     problem:
       'Pharmacy operations depend on accurate inventory visibility and clear, repeatable workflows across daily tasks.',
     architecture:
@@ -177,25 +204,44 @@ export const projects = [
     ],
   },
   {
-    id: 'portfolio',
-    name: 'Portfolio',
+    id: 'nexora-bpo',
+    name: 'Nexora BPO',
     category: 'Full-Stack Web',
-    type: 'Personal website',
+    type: 'Business website',
     summary:
-      'A personal web presence connecting an Angular experience to a Node.js and PostgreSQL backend.',
-    tech: ['Angular', 'Node.js', 'PostgreSQL'],
-    liveUrl: 'https://akbarkhant.com',
-    repoUrl: 'https://github.com/akbarkhant/Portfolio.git',
+      'A public-facing website showcasing Nexora’s call center and customer experience, lead generation, and technology services.',
+    tech: [],
+    liveUrl: 'https://nexorabpo.vercel.app',
+    screenshots: [
+      {
+        src: '/assets/projects/nexora-home.png',
+        title: 'Home',
+        alt: 'Nexora website homepage introducing its BPO services',
+      },
+      {
+        src: '/assets/projects/nexora-services.png',
+        title: 'Services',
+        alt: 'Nexora call center, lead generation, and technology services',
+      },
+      {
+        src: '/assets/projects/nexora-difference.png',
+        title: 'The Nexora Difference',
+        alt: 'Nexora approach and team partnership information',
+      },
+      {
+        src: '/assets/projects/nexora-contact.png',
+        title: 'Contact',
+        alt: 'Nexora contact form for requesting a conversation',
+      },
+    ],
     problem:
-      'A professional portfolio should present work clearly while remaining straightforward to extend and maintain.',
-    architecture:
-      'An Angular front end is paired with a Node.js backend and PostgreSQL persistence for a structured full-stack foundation.',
-    security:
-      'The application uses a clear client/API boundary and production hosting configured for HTTPS.',
+      'Explain Nexora’s BPO services clearly and give potential clients a direct way to start a conversation.',
+    architecture: 'Implementation details and technology stack were not provided.',
+    security: 'Hosting and security implementation details were not provided.',
     outcomes: [
-      'Live at akbarkhant.com',
-      'Angular and Node.js full-stack implementation',
-      'Structured PostgreSQL persistence',
+      'Showcases call center & CX, lead generation, and technology services',
+      'Highlights Nexora’s flexible partnership approach',
+      'Provides a contact form and live website',
     ],
   },
 ];
